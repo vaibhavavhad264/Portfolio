@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#FAF9F5"/>
+  <rect x="48" y="48" width="1104" height="534" rx="16" stroke="#D4DDD9" stroke-width="2"/>
+  <text x="88" y="132" fill="#00645C" font-family="system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="1.2">MCA STUDENT · SARDAR PATEL INSTITUTE OF TECHNOLOGY, MUMBAI</text>
+  <text x="88" y="242" fill="#132322" font-family="system-ui, sans-serif" font-size="84" font-weight="700" letter-spacing="-2">Vaibhav Avhad</text>
+  <text x="88" y="304" fill="#132322" font-family="system-ui, sans-serif" font-size="34" font-weight="500">Full-Stack (MERN) Developer · Data Science, Analytics &amp; ML</text>
+  <text x="88" y="382" fill="#445755" font-family="system-ui, sans-serif" font-size="26">Web apps and ML pipelines that help people make sense of data,</text>
+  <text x="88" y="418" fill="#445755" font-family="system-ui, sans-serif" font-size="26">from a WhatsApp chat export to Mumbai’s water supply.</text>
+  <path d="M88 510 H1112" stroke="#D4DDD9" stroke-width="1.5"/>
+  <text x="88" y="548" fill="#00645C" font-family="monospace" font-size="20">99.07 MCA CET · 8.31 BCA CGPA · 2× INTRA-UNIVERSITY KABADDI CHAMPION</text>
+  <path d="M790 480 L812 454 L832 496 L854 434 L874 504 L898 446 L922 480 C962 480 990 462 1030 468 C1065 474 1090 464 1112 470" stroke="#00645C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

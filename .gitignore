@@ -1,0 +1,22 @@
+# Dependencies & build output
+node_modules/
+dist/
+*/dist/
+coverage/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Local verification / temporary artifacts
+.playwright-artifacts/
+scratch/
